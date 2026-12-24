@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,17 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <div class="holiday-overlay" id="holiday-greeting" aria-hidden="true">
+    <section class="holiday-card" role="dialog" aria-modal="true" aria-labelledby="holiday-title">
+      <button class="holiday-close" type="button" aria-label="Weihnachtsgruß schließen">×</button>
+      <div class="holiday-art" aria-hidden="true"><span class="holiday-spark spark-one">✦</span><span class="holiday-spark spark-two">✧</span><span class="holiday-branch">✳</span><span class="holiday-ornament">✧</span></div>
+      <p class="holiday-eyebrow">BAUELEMENTE MEISTER · MAYEN-KOBLENZ</p>
+      <h2 id="holiday-title">Frohe <em>Weihnachten!</em></h2>
+      <p class="holiday-message">Wir wünschen Ihnen und Ihrer Familie besinnliche Feiertage, erholsame Stunden und einen guten Start in ein gesundes neues Jahr.</p>
+      <span class="holiday-signature">Herzliche Festtagsgrüße</span>
+      <button class="holiday-continue" type="button">Weiter zur Website <span>↗</span></button>
+    </section>
+  </div>
   <div class="topline"><div class="wrap top-inner"><span>Handwerk. Qualität. Verlässlichkeit.</span><span class="top-location">Mayen-Koblenz & Umgebung</span></div></div>
   <header class="site-header" id="top">
     <div class="wrap nav-wrap">
@@ -92,5 +103,6 @@ Wir setzen auf höchste Präzision, moderne Standards und meisterhafte Qualität
   <footer class="footer"><div class="wrap footer-top"><a class="brand footer-brand" href="#top"><span class="brand-fallback">BAUELEMENTE <b>MEISTER</b></span></a><p>Qualität, die Zuhause beginnt.<br>Am Berg 8 · 56729 Kehrig<br>+49 171 5834159 · bauelemente.meister@web.de</p><a class="back-top" href="#top">Zurück nach oben ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Bauelemente Meister</span><div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></div></footer>
   <script src="assets/js/main.js"></script>
 </body></html>
+
 
 
